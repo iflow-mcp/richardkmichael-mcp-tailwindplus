@@ -1,0 +1,35 @@
+{
+  "version": "3.0.0",
+  "downloaded_at": "2025-01-01T00:00:00Z",
+  "component_count": 1,
+  "download_duration": 1.0,
+  "downloader_version": "3.0.0-rc1",
+  "tailwindplus": {
+    "Marketing": {
+      "Hero Sections": {
+        "Simple centered": {
+          "snippets": [
+            {
+              "name": "html",
+              "version": 3,
+              "mode": "light",
+              "language": "html",
+              "code": "<div class=\"test\">Simple Hero</div>",
+              "preview": "<div>Simple Hero Preview</div>",
+              "supportsDarkMode": false
+            },
+            {
+              "name": "react",
+              "version": 4,
+              "mode": "dark",
+              "language": "jsx",
+              "code": "export default function SimpleHero() { return <div className=\"test\">Simple Hero</div>; }",
+              "preview": "<div>Simple Hero Preview</div>",
+              "supportsDarkMode": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

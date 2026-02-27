@@ -3,7 +3,7 @@ requires = ["uv_build>=0.7.19,<0.10.0"]
 build-backend = "uv_build"
 
 [project]
-name = "mcp-tailwindplus"
+name = "iflow_mcp_richardkmichael_mcp_tailwindplus"
 version = "2.1.0"
 description = "FastMCP server for browsing and searching TailwindPlus components"
 readme = "README.md"
@@ -19,7 +19,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
     "fastmcp==2.14.5",
     "packaging==26.0",
@@ -32,7 +32,7 @@ Repository = "https://github.com/richardkmichael/mcp-tailwindplus"
 Issues = "https://github.com/richardkmichael/mcp-tailwindplus/issues"
 
 [project.scripts]
-mcp-tailwindplus = "mcp_tailwindplus:main"
+iflow_mcp_richardkmichael_mcp_tailwindplus = "iflow_mcp_richardkmichael_mcp_tailwindplus:main"
 
 # Development tool configuration
 [tool.ruff]

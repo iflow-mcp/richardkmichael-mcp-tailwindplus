@@ -6,7 +6,7 @@ import os
 import sys
 from importlib.metadata import version
 
-__version__ = version("mcp-tailwindplus")
+__version__ = version("iflow_mcp_richardkmichael_mcp_tailwindplus")
 
 from .server import create_server
 from .tailwind_plus import TailwindPlus
